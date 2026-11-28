@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Санузел под ключ и инженерная сантехника — Владивосток | Мастер Сергей</title>
+<style>
+  :root {
+    --bg: #121619; --card: #1b2126; --border: #33414d;
+    --accent: #e09f3e; --green: #2ea043; --text: #f0f4f8; --muted: #9fb3c8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 18px 14px; width: 100%; overflow-x: hidden;
+    background: radial-gradient(circle at top, #1f2933 0%, var(--bg) 85%);
+    color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .wrap { width: 100%; max-width: 760px; }
+  .hero {
+    background: linear-gradient(180deg, #222b33 0%, var(--card) 100%);
+    border: 1px solid var(--border); border-radius: 14px;
+    padding: 26px 20px; text-align: center;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.55); margin-bottom: 16px;
+  }
+  .city-badge {
+    display: inline-block; padding: 5px 14px; border-radius: 20px;
+    background: rgba(224,159,62,0.14); border: 1px solid var(--accent);
+    color: var(--accent); font-size: 0.84rem; font-weight: 600; margin-bottom: 12px;
+  }
+  h1 { margin: 0 0 10px; font-size: clamp(1.55rem, 4.2vw, 2.2rem); color: #ffffff; line-height: 1.2; }
+  .lead { margin: 0 auto 18px; max-width: 580px; color: var(--muted); line-height: 1.55; font-size: 0.98rem; }
+  .promo-box {
+    background: linear-gradient(135deg, rgba(224,159,62,0.18) 0%, rgba(46,160,67,0.16) 100%);
+    border: 2px dashed var(--accent); border-radius: 12px;
+    padding: 16px 18px; margin-bottom: 18px; text-align: center;
+  }
+  .promo-title { color: var(--accent); font-weight: 800; font-size: 1.05rem; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 6px; }
+  .promo-text { margin: 0; font-size: 0.95rem; line-height: 1.45; color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 18px; }
+  .card {
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+    padding: 18px; box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+  }
+  .card h3 { margin: 0 0 8px; color: var(--accent); font-size: 1.05rem; }
+  .card p { margin: 0; font-size: 0.9rem; line-height: 1.5; color: var(--muted); }
+  .card ul { margin: 8px 0 0; padding-left: 18px; font-size: 0.9rem; line-height: 1.5; color: var(--text); }
+  .contact-box {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 12px; padding: 20px; text-align: center;
+  }
+  .btn-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    text-decoration: none; padding: 12px 20px; border-radius: 8px;
+    font-weight: 700; font-size: 0.95rem; cursor: pointer; border: none;
+  }
+  .btn.wa { background: #25d366; color: #0b1a10; }
+  .btn.tg { background: #2aabee; color: #ffffff; }
+  .btn.mail { background: #33414d; color: #ffffff; border: 1px solid #52667a; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero">
+    <div class="city-badge">📍 Владивосток • Частный мастер Сергей</div>
+    <h1>Санузел под ключ и разводка инженерной сантехники</h1>
+    <p class="lead">Качественный ремонт ванных комнат и санузлов с нуля. Индивидуальный подход к каждому объекту, точная геометрия плитки и надёжная скрытая разводка труб без протечек.</p>
+          <div class="btn-row">
+      <a class="btn wa" href="#contacts">🎟️ Забрать купон на скидку 10–20%</a>
+      <button type="button" class="btn mail" onclick="copyEmail()">✉️ Почта: cepera744@gmail.com</button>
+    </div>
+
+   <div class="promo-box">
+    <div class="promo-title">🎟️ Купон на скидку 10–20% по этой визитке</div>
+    <p class="promo-text">
+      <strong>Выезд на замер и расчёт сметы по Владивостоку — БЕСПЛАТНО.</strong><br>
+      Предъявителю этого электронного купона (покажите экран мастеру при замере) — <strong>скидка от 10% до 20%</strong> на разводку инженерной сантехники и ремонт санузла под ключ.
+    </p>
+    <div style="margin-top:10px; display:inline-block; padding:6px 14px; background:rgba(0,0,0,0.45); border:1px solid var(--accent); border-radius:6px; font-family:monospace; font-size:0.95rem; color:var(--accent); letter-spacing:1px;">
+      ПРОМО-КУПОН: #VL-MASTER-20
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>🚿 Санузел под ключ</h3>
+      <ul>
+        <li>Демонтаж, выравнивание стен и полов по маякам</li>
+        <li>Гидроизоляция мокрых зон</li>
+        <li>Укладка керамогранита и плитки любой сложности (запил 45°)</li>
+        <li>Монтаж ванн, душевых поддонов, инсталляций и мебели</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>🔧 Инженерная сантехника</h3>
+      <ul>
+        <li>Коллекторная и тройниковая разводка водоснабжения (сшитый полиэтилен, полипропилен, медь)</li>
+        <li>Сборка аккуратных сантехнических узлов с редукторами давления и фильтрами</li>
+        <li>Замена стояков, канализации и перенос полотенцесушителей</li>
+        <li>Опрессовка системы и проверка герметичности</li>
+      </ul>
+    </div>
+
+       <div class="contact-box" id="contacts">
+    <h3 style="margin:0 0 8px; color:var(--accent);">Связаться с мастером для бесплатного замера</h3>
+    <p style="margin:0; color:var(--muted); font-size:0.94rem;">Напишите на почту <strong>cepera744@gmail.com</strong> — опишите задачу и оставьте свой номер, я перезвоню, проконсультирую по разводке и закреплю за вами купон <strong>#VL-MASTER-20</strong> на скидку 10–20%.</p>
+    <div class="btn-row">
+      <a class="btn wa" href="mailto:cepera744@gmail.com?subject=Заявка%20по%20купону%20%23VL-MASTER-20%20(Санузел%20под%20ключ)">📩 Написать заявку на почту</a>
+      <button type="button" class="btn mail" onclick="copyEmail()">📋 Скопировать cepera744@gmail.com</button>
+    </div>
+    <div id="copiedMsg" style="display:none; margin-top:12px; color:#9eff9e; font-size:0.9rem;">
+      ✅ Почта <strong>cepera744@gmail.com</strong> скопирована!
+    </div>
+  </div>
+
+<script>
+  function copyPhone() {
+    if (navigator.clipboard) navigator.clipboard.writeText('89502993848');
+    const msg = document.getElementById('copiedMsg');
+    if (msg) msg.style.display = 'block';
+  }
+</script>
+
+</body>
+</html>
