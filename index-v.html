@@ -72,7 +72,8 @@
       <button type="button" class="btn mail" onclick="copyEmail()">✉️ Почта: cepera744@gmail.com</button>
     </div>
 
-   <div class="promo-box">
+   </div>
+  <div class="promo-box">
     <div class="promo-title">🎟️ Купон на скидку 10–20% по этой визитке</div>
     <p class="promo-text">
       <strong>Выезд на замер и расчёт сметы по Владивостоку — БЕСПЛАТНО.</strong><br>
@@ -104,7 +105,18 @@
       </ul>
     </div>
 
-       <div class="contact-box" id="contacts">
+    <div class="card">
+      <h3>🛡️ Индивидуальный подход</h3>
+      <ul>
+        <li>Помощь в подборе и закупке проверенных материалов</li>
+        <li>Прозрачная смета без скрытых доплат в процессе</li>
+        <li>Аккуратная работа, порядок на объекте и соблюдение сроков</li>
+        <li>Гарантия на все выполненные сантехнические и плиточные работы</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="contact-box" id="contacts">
     <h3 style="margin:0 0 8px; color:var(--accent);">Связаться с мастером для бесплатного замера</h3>
     <p style="margin:0; color:var(--muted); font-size:0.94rem;">Напишите на почту <strong>cepera744@gmail.com</strong> — опишите задачу и оставьте свой номер, я перезвоню, проконсультирую по разводке и закреплю за вами купон <strong>#VL-MASTER-20</strong> на скидку 10–20%.</p>
     <div class="btn-row">
@@ -116,13 +128,15 @@
     </div>
   </div>
 
+</div>
+
 <script>
-  function copyPhone() {
-    if (navigator.clipboard) navigator.clipboard.writeText('89502993848');
+  function copyEmail() {
+    if (navigator.clipboard) navigator.clipboard.writeText('cepera744@gmail.com');
     const msg = document.getElementById('copiedMsg');
     if (msg) msg.style.display = 'block';
   }
 </script>
-
 </body>
 </html>
+
